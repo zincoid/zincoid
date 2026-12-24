@@ -1,16 +1,27 @@
-## Hi there 👋
-
 <!--
 **zincoid/zincoid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
+
+<p>
+  <a href="https://count.getloli.com" target="_blank">
+    <img
+      align="right"
+      width="252"
+      src="https://count.getloli.com/@Zincoid?name=Zincoid&theme=booru-lewd&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto"
+      alt="Moe Counter!"
+    />
+  </a>
+  &emsp;<samp><b>zincoid@github</b>:~</samp>
+  <br />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://typingsvg.vercel.app/api/svg?text=%3E+Hi%2C+I%27m+Zincoid.%3B%3E+Welcome+to+my+GitHub!&font=JetBrains+Mono&fontSize=32&fontWeight=700&letterSpacing=0&color=%2379C0FF&width=490&height=56&center=false&vCenter=true&border=false&backgroundOpacity=0&repeat=true&typingSpeed=0.1&deleteSpeed=0.04&pause=2000&cursorStyle=underline"
+    />
+    <img
+      src="https://typingsvg.vercel.app/api/svg?text=%3E+Hi%2C+I%27m+Zincoid.%3B%3E+Welcome+to+my+GitHub.&font=JetBrains+Mono&fontSize=32&fontWeight=700&letterSpacing=0&color=%230969DA&width=490&height=56&center=false&vCenter=true&border=false&backgroundOpacity=0&repeat=true&typingSpeed=0.1&deleteSpeed=0.04&pause=2000&cursorStyle=underline"
+      alt="Hi, I'm Zincoid."
+    />
+  </picture>
+  <br clear="both" />
+</p>
