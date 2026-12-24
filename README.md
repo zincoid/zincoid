@@ -16,10 +16,19 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://typingsvg.vercel.app/api/svg?text=%3E+Hi%2C+I%27m+Zincoid.%3B%3E+Welcome+to+my+GitHub!&font=JetBrains+Mono&fontSize=32&fontWeight=700&letterSpacing=0&color=%2379C0FF&width=490&height=56&center=false&vCenter=true&border=false&backgroundOpacity=0&repeat=true&typingSpeed=0.1&deleteSpeed=0.04&pause=2000&cursorStyle=underline"
+      srcset="https://typingsvg.vercel.app/api/svg?text=%3E&font=JetBrains+Mono&fontSize=32&fontWeight=700&letterSpacing=0&color=%2379C0FF&width=38&height=56&center=false&vCenter=true&border=false&backgroundOpacity=0&repeat=false&typingSpeed=0.01&deletionBehavior=stay&cursorStyle=blank"
     />
     <img
-      src="https://typingsvg.vercel.app/api/svg?text=%3E+Hi%2C+I%27m+Zincoid.%3B%3E+Welcome+to+my+GitHub.&font=JetBrains+Mono&fontSize=32&fontWeight=700&letterSpacing=0&color=%230969DA&width=490&height=56&center=false&vCenter=true&border=false&backgroundOpacity=0&repeat=true&typingSpeed=0.1&deleteSpeed=0.04&pause=2000&cursorStyle=underline"
+      src="https://typingsvg.vercel.app/api/svg?text=%3E&font=JetBrains+Mono&fontSize=32&fontWeight=700&letterSpacing=0&color=%230969DA&width=38&height=56&center=false&vCenter=true&border=false&backgroundOpacity=0&repeat=false&typingSpeed=0.01&deletionBehavior=stay&cursorStyle=blank"
+      alt="&gt;"
+    />
+  </picture><picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://typingsvg.vercel.app/api/svg?text=Hi%2C+I%27m+Zincoid.%3BWelcome+to+my+GitHub%21&font=JetBrains+Mono&fontSize=32&fontWeight=700&letterSpacing=0&color=%2379C0FF&width=452&height=56&center=false&vCenter=true&border=false&backgroundOpacity=0&repeat=true&typingSpeed=0.1&deleteSpeed=0.04&pause=2000&cursorStyle=underline"
+    />
+    <img
+      src="https://typingsvg.vercel.app/api/svg?text=Hi%2C+I%27m+Zincoid.%3BWelcome+to+my+GitHub%21&font=JetBrains+Mono&fontSize=32&fontWeight=700&letterSpacing=0&color=%230969DA&width=452&height=56&center=false&vCenter=true&border=false&backgroundOpacity=0&repeat=true&typingSpeed=0.1&deleteSpeed=0.04&pause=2000&cursorStyle=underline"
       alt="Hi, I'm Zincoid."
     />
   </picture>
